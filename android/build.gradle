@@ -1,0 +1,34 @@
+buildscript {
+    repositories {
+        google()  // Ensure Google Maven repository is included
+        mavenCentral()  // Use mavenCentral() instead of jcenter() because jcenter is deprecated
+    }
+
+    dependencies {
+        classpath "com.google.gms:google-services:4.3.14"
+        classpath 'com.android.tools.build:gradle:8.1.0'
+  // Correct version (use latest stable version)
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()  // Ensure you are using mavenCentral
+    }
+}
+
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+    kotlinOptions {
+        jvmTarget = "1.8" // Change to "11" if you want to target Java 11
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

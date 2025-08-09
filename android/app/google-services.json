@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "632060029826",
+    "project_id": "homeservices-e16b0",
+    "storage_bucket": "homeservices-e16b0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632060029826:android:7bd29d5a5da39690013d9b",
+        "android_client_info": {
+          "package_name": "com.example.sahatii"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "632060029826-uj5srrjojaau47pkf0814kqrflvruepl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sahatii",
+            "certificate_hash": "190e89d54e23f87e6d17493fcf4807c1e13d242b"
+          }
+        },
+        {
+          "client_id": "632060029826-nomanv44qamjqfs0csnigf23nh3b131t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcsGOiHH1G3niJS2AzeM8718aZONjapGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "632060029826-nomanv44qamjqfs0csnigf23nh3b131t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
